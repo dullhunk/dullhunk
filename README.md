@@ -7,7 +7,7 @@ I'm currently writing an undergraduate textbook and course called *Coding Your F
 * comments
 * questions
 * pull requests
-* contributions
+* contributions and feedback
 * github stars, if you find the guidebook useful ⭐️
 
 There's more info on me at [manchester.ac.uk/staff/duncan.hull](https://personalpages.manchester.ac.uk/staff/duncan.hull/)
