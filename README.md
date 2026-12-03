@@ -2,7 +2,7 @@
 
 Hello, my name is Duncan, I'm a Senior Lecturer (≈ [Associate Professor](https://en.wikipedia.org/wiki/Associate_professor)) in the Department of Computer Science at the University of Manchester. 
 
-I'm currently writing an undergraduate textbook and course called *Coding Your Future* at [cdyf.me](https://www.cdyf.me/) to help students design, build, test and code their future in computing. I welcome any: 
+I teach software engineering and professional skills, the latter of uses a textbook I'm currently writing called *Coding Your Future* at [cdyf.me](https://www.cdyf.me/) to help students design, build, test and code their future in computing. I welcome any: 
 
 * comments
 * questions
